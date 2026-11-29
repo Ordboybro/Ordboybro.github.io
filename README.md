@@ -11,7 +11,7 @@
 
 Emoji Drops is a portfolio web application built from scratch with vanilla HTML, CSS and JavaScript. It recreates the feel of a modern case-opening interface while keeping the project in a controlled, static-first architecture.
 
-The product focuses on a few existing surfaces and makes them feel coherent and production-ready:
+The application implements the following virtual-item and interface flows:
 
 - 📦 themed Cases with weighted rarity drops and a reel-style opening flow
 - ⚡ Upgrade with an authoritative transaction result and separate visual animation
@@ -120,8 +120,6 @@ Security-sensitive issues should be reported privately. See [SECURITY.md](SECURI
 
 Do not commit credentials, service-role keys or other secrets. Supabase server-side credentials must stay out of the client bundle.
 
-## 👨‍💻 Author
+## Project resources
 
-**ORDBOY**
-
-[GitHub profile](https://github.com/Ordboybro)
+[Showcase](docs/SHOWCASE.md) · [Supabase setup](docs/SUPABASE-SETUP.md) · [Quality benchmark](docs/QUALITY-BENCHMARK.md) · [Security policy](SECURITY.md)
