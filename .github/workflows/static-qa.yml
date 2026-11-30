@@ -183,8 +183,6 @@ jobs:
         run: node tests/emoji-drops-mobile-e2e.js
       - name: Recovery and multi-tab E2E
         run: node tests/emoji-drops-recovery-e2e.js
-      - name: Live Supabase anonymous security matrix
-        run: node tests/emoji-drops-supabase-anon-security-e2e.js
       - name: Security audit
         run: node tests/emoji-drops-security-audit.js
       - name: P2-P4 architecture audit
@@ -203,6 +201,8 @@ jobs:
         run: node tests/emoji-drops-production-smoke.js
       - name: Final P2/P3 contract smoke
         run: node tests/emoji-drops-p5-p3-self-test.js
+      - name: Live Supabase anonymous security matrix
+        run: node tests/emoji-drops-supabase-anon-security-e2e.js
       - name: Release evidence manifest
         if: always()
         run: |
