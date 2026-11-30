@@ -4,15 +4,15 @@
 
 **[Open Emoji Drops](https://ordboybro.github.io/)**
 
-The deployed GitHub Pages site is the primary interactive demo. It uses the same `main` branch release that is checked by CI.
+GitHub Pages hosts the interactive frontend. Publication and release verification are separate: successful deployment does not establish that the configured live backend is reachable or that the full quality gate passes.
 
 ## Visual QA
 
 The release workflow captures browser screenshots for the current visual-regression pass.
 
-**[Open the latest visual QA workflow run](https://github.com/Ordboybro/Ordboybro.github.io/actions/runs/35998251454)**
+**[Browse QA workflow runs](https://github.com/Ordboybro/Ordboybro.github.io/actions/workflows/static-qa.yml)**
 
-The screenshots are stored as the `emoji-drops-visual-qa-35998251454` workflow artifact for the exact tested commit.
+Select a run for the relevant commit. When available, screenshots are stored in the `emoji-drops-visual-qa-<run_id>` artifact. Artifacts expire according to workflow retention settings. A failed or skipped required check is not release acceptance.
 
 ## What to inspect in the demo
 
